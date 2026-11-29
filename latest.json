@@ -1,9 +1,9 @@
 {
-  "version": "0.27.3",
-  "code": 27003,
-  "apk": "Vishvora_0.27.3.apk",
-  "sha256": "c9cf2e7c71ffb737efb1a02ccc65fb8c7f54431f84d5435aad86ab4a3aa0c6aa",
+  "version": "0.27.4",
+  "code": 27004,
+  "apk": "Vishvora_0.27.4.apk",
+  "sha256": "54b73a130d21eee60d00704fe168c24f5214a30323b794393a6c7ed4926c1423",
   "size": 10882325,
-  "notes": "Vishvora 0.27.3 - Page turns now fill the screen from top to bottom the whole way through, like Google Play Books: only the text bends, and the page underneath no longer shows above or below the turning page.",
-  "date": "2026-11-25"
+  "notes": "Vishvora 0.27.4 - Fixed: \"Writing ran into a problem\" after typing in the Reader (Ask, notes, search) deep in a long book. - The page behind the Ask sheet no longer gets squashed or moves when the keyboard comes up.",
+  "date": "2026-11-30"
 }
