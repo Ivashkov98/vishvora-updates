@@ -1,9 +1,9 @@
 {
-  "version": "0.27.5",
-  "code": 27005,
-  "apk": "Vishvora_0.27.5.apk",
-  "sha256": "39505c66a1ab6ebfdcf4f174ec92a4a3f65ea075119ea3acf2b116e4075be157",
+  "version": "0.27.6",
+  "code": 27006,
+  "apk": "Vishvora_0.27.6.apk",
+  "sha256": "645e8c88ff4702ae4b89d835e04448b19d9f0dc07cca5ec713e8bb230e5253c8",
   "size": 10882325,
-  "notes": "Vishvora 0.27.5 - Adding a book: a chapter missing from the book's own table of contents now gets its own place instead of being joined onto the chapter before it.",
+  "notes": "Vishvora 0.27.6 - The book's contents pages no longer cut off their last row: each page holds exactly as many chapters as fit.",
   "date": "2026-11-30"
 }
