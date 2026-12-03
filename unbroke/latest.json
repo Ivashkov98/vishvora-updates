@@ -1,9 +1,9 @@
 {
-  "versionCode": 15,
-  "versionName": "1.0.15",
-  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/unbroke/Unbroke-15.apk",
-  "sha256": "63ec182bf4c9eeb189d0b0b19eef6e652255b7390073255e6a2f3a7e9bdb76ca",
-  "size": 312070,
-  "notes": "Reads SMS more carefully: ads and offers are ignored, and payments to credit cards the app didn't know about no longer land on your bank balance (the card is added for you). Wrongly imported ones are cleaned up automatically.",
+  "versionCode": 16,
+  "versionName": "1.0.16",
+  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/unbroke/Unbroke-16.apk",
+  "sha256": "06640785d9619662bb3bc49d74f4eb4400adbf1307d355c9c42a5ea74e9bd0dd",
+  "size": 318682,
+  "notes": "Re-reads every SMS with much stricter rules: loan offers, ads, shop notices and loan-account statements no longer count as money; transfers between your own accounts aren't income; debit cards and slice savings land on the right account. New: Settings > Export SMS check.",
   "date": "2026-12-03"
 }
