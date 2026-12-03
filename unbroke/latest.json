@@ -1,0 +1,9 @@
+{
+  "versionCode": 14,
+  "versionName": "1.0.14",
+  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/unbroke/Unbroke-14.apk",
+  "sha256": "a051de2893945abc012ab525131d5ffa4143ba37056738f86d667d832262edea",
+  "size": 308798,
+  "notes": "Runway uses your budgets (no more crazy totals). Transfers between your own accounts and duplicate SMS no longer count as spending. Tap 'In banks' to fix balances. Early-paid and bounced EMIs handled. Circles, dots and text no longer overlap; + button sits beside the tab bar. One-tap updates from here on.",
+  "date": "2026-12-03"
+}

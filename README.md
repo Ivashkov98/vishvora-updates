@@ -9,3 +9,10 @@ Only the newest APK is kept here. Each update is one commit that adds the new AP
 latest.json. The steps are in the app's project, docs/HANDOFF-ANDROID.md, section 4.7 ("Publishing an update").
 
 To install Vishvora by hand on a new device, open the APK file named in latest.json here and tap "Download raw file".
+
+## Unbroke
+
+The Unbroke app looks in `unbroke/` instead: it reads
+`https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/unbroke/latest.json` and installs the APK it
+names after checking its SHA-256. Only the newest Unbroke APK is kept in `unbroke/`; the Vishvora files above are
+separate and untouched by Unbroke updates.
