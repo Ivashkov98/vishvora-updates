@@ -1,9 +1,9 @@
 {
-  "versionCode": 16,
-  "versionName": "1.0.16",
-  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/unbroke/Unbroke-16.apk",
-  "sha256": "06640785d9619662bb3bc49d74f4eb4400adbf1307d355c9c42a5ea74e9bd0dd",
-  "size": 318682,
-  "notes": "Re-reads every SMS with much stricter rules: loan offers, ads, shop notices and loan-account statements no longer count as money; transfers between your own accounts aren't income; debit cards and slice savings land on the right account. New: Settings > Export SMS check.",
+  "versionCode": 19,
+  "versionName": "1.0.19",
+  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/unbroke/Unbroke-19.apk",
+  "sha256": "8069542f44ae46ca68e060f487710ad0a37960033cf1fe4b35ebb15823096aae",
+  "size": 330746,
+  "notes": "Who owes who: a running tab per person, 'Someone else paid this' on bills and EMIs, notes on transactions, and payments to/from people spotted in your SMS. Missed EMIs now stay on the list as overdue until they're paid.",
   "date": "2026-12-03"
 }
