@@ -1,9 +1,9 @@
 {
-  "versionCode": 22,
-  "versionName": "1.0.22",
-  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/unbroke/Unbroke-22.apk",
-  "sha256": "6cf6641ee223b7140e91816d1871361bd08483de339a057f36a9446e77f3aa66",
-  "size": 331390,
-  "notes": "Budgets now measure day-to-day spending only: bills from your list (yearly memberships, maid, subscriptions) no longer push a budget over. Lock screen centred. Tidier person page.",
+  "versionCode": 24,
+  "versionName": "1.0.24",
+  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/unbroke/Unbroke-24.apk",
+  "sha256": "911040b014da35d9f6a7f144b3887d5fb654b1c17efa091166583d55955e1986",
+  "size": 336602,
+  "notes": "New Mono look: black & white with a dot grid and dot-matrix numbers (Settings → Look). Who owes who, notes on transactions, missed EMIs stay due, budgets count day-to-day spending only, centred lock screen.",
   "date": "2026-12-04"
 }
