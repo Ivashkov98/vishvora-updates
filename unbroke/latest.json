@@ -1,9 +1,9 @@
 {
-  "versionCode": 19,
-  "versionName": "1.0.19",
-  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/unbroke/Unbroke-19.apk",
-  "sha256": "8069542f44ae46ca68e060f487710ad0a37960033cf1fe4b35ebb15823096aae",
-  "size": 330746,
-  "notes": "Who owes who: a running tab per person, 'Someone else paid this' on bills and EMIs, notes on transactions, and payments to/from people spotted in your SMS. Missed EMIs now stay on the list as overdue until they're paid.",
-  "date": "2026-12-03"
+  "versionCode": 22,
+  "versionName": "1.0.22",
+  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/unbroke/Unbroke-22.apk",
+  "sha256": "6cf6641ee223b7140e91816d1871361bd08483de339a057f36a9446e77f3aa66",
+  "size": 331390,
+  "notes": "Budgets now measure day-to-day spending only: bills from your list (yearly memberships, maid, subscriptions) no longer push a budget over. Lock screen centred. Tidier person page.",
+  "date": "2026-12-04"
 }
