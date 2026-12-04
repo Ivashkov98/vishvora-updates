@@ -1,9 +1,9 @@
 {
-  "versionCode": 28,
-  "versionName": "1.0.28",
-  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/unbroke/Unbroke-28.apk",
-  "sha256": "f3171dfc4ea524664130fd5279b38adb1075ea320c849a5648039b78a5d6477a",
-  "size": 398330,
-  "notes": "Credit card statement PDFs (HDFC, SBI Card, slice, ICICI and more, locked ones too) and several statements at once: Settings → Import statements. Cards take their bill, minimum and due date from the latest statement. Payday plan: tap any line to see what's in it, and flip through the next 12 paydays.",
+  "versionCode": 29,
+  "versionName": "1.0.29",
+  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/unbroke/Unbroke-29.apk",
+  "sha256": "f0710ea39bea5ad83448930e017787ff82f160bcaa72f97b428aab3b190338ef",
+  "size": 402006,
+  "notes": "Card EMIs that have finished no longer count: each EMI on a card is tracked with the bills it's still on, and the next minimum due is worked out from interest, the EMIs still running and 5% of the balance. See or change them in the card's settings.",
   "date": "2026-12-04"
 }
