@@ -1,9 +1,9 @@
 {
-  "versionCode": 24,
-  "versionName": "1.0.24",
-  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/unbroke/Unbroke-24.apk",
-  "sha256": "911040b014da35d9f6a7f144b3887d5fb654b1c17efa091166583d55955e1986",
-  "size": 336602,
-  "notes": "New Mono look: black & white with a dot grid and dot-matrix numbers (Settings → Look). Who owes who, notes on transactions, missed EMIs stay due, budgets count day-to-day spending only, centred lock screen.",
+  "versionCode": 25,
+  "versionName": "1.0.25",
+  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/unbroke/Unbroke-25.apk",
+  "sha256": "b3975d8253a6f2ac1389bd69be299c4d6ca9487269be2f69f57c51b25ff1feb3",
+  "size": 354134,
+  "notes": "Import a bank statement (Settings → Your data): adds salary, auto-debited EMIs and anything else the SMS missed, without duplicates. Download it from net banking as Excel or CSV.",
   "date": "2026-12-04"
 }
