@@ -1,9 +1,9 @@
 {
-  "versionCode": 34,
-  "versionName": "1.0.34",
-  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/unbroke/Unbroke-34.apk",
-  "sha256": "9eda90b9d6268ffe70b92ffd38b3f4eaa7075b783b6d64f5a5d115bad6cc9391",
-  "size": 470418,
-  "notes": "Payday checklist: everything to pay this month in order, with Pay buttons, ticking itself off as the SMS arrive. Card pilot: which card to use for what (and a home-screen widget). Ask: questions and what-ifs about your money, optionally with your own Gemini key. Fixed: card payments through CRED were counted twice in Activity.",
-  "date": "2026-12-05"
+  "versionCode": 35,
+  "versionName": "1.0.35",
+  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/unbroke/Unbroke-35.apk",
+  "sha256": "2b068bd6bcb8e1a98dc3c2973cbed3b1ef0f7882d2704c935484fb6f0edcf717",
+  "size": 482102,
+  "notes": "Ask: with a Gemini key, every question now goes to Gemini. With 'Let Gemini work with my numbers' on, it answers like a coach and asks the phone for the exact numbers it needs (spending, debts, what-ifs, the payday plan), and follow-up questions keep the conversation. Without a key, 'should I' questions are no longer answered as lookups.",
+  "date": "2026-12-06"
 }
