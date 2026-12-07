@@ -1,9 +1,9 @@
 {
-  "versionCode": 35,
-  "versionName": "1.0.35",
-  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/unbroke/Unbroke-35.apk",
-  "sha256": "2b068bd6bcb8e1a98dc3c2973cbed3b1ef0f7882d2704c935484fb6f0edcf717",
-  "size": 482102,
-  "notes": "Ask: with a Gemini key, every question now goes to Gemini. With 'Let Gemini work with my numbers' on, it answers like a coach and asks the phone for the exact numbers it needs (spending, debts, what-ifs, the payday plan), and follow-up questions keep the conversation. Without a key, 'should I' questions are no longer answered as lookups.",
-  "date": "2026-12-06"
+  "versionCode": 37,
+  "versionName": "1.0.37",
+  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/unbroke/Unbroke-37.apk",
+  "sha256": "64de215c321a80d1f5cba97daf290a4d6f1c86787d36de4c59fb29293939e177",
+  "size": 520782,
+  "notes": "New Future tab: Money Multiverse plays out your next five years from your own numbers, hundreds of times, so you see odds, not guesses. Fork what-ifs in plain words and compare them on a live chart you can scrub. Pathfinder tries thousands of plans and gives you a dated playbook your payday checklist follows. Coach and Ask now live in Future. And motion everywhere: cards rise in, presses tilt, tabs and pages swing.",
+  "date": "2026-12-08"
 }
