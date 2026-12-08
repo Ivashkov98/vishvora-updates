@@ -1,9 +1,9 @@
 {
-  "versionCode": 37,
-  "versionName": "1.0.37",
-  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/unbroke/Unbroke-37.apk",
-  "sha256": "64de215c321a80d1f5cba97daf290a4d6f1c86787d36de4c59fb29293939e177",
-  "size": 520782,
-  "notes": "New Future tab: Money Multiverse plays out your next five years from your own numbers, hundreds of times, so you see odds, not guesses. Fork what-ifs in plain words and compare them on a live chart you can scrub. Pathfinder tries thousands of plans and gives you a dated playbook your payday checklist follows. Coach and Ask now live in Future. And motion everywhere: cards rise in, presses tilt, tabs and pages swing.",
+  "versionCode": 41,
+  "versionName": "1.0.41",
+  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/unbroke/Unbroke-41.apk",
+  "sha256": "4d5ef778c7ca7384268f8f3bb350b7eabcbfc665edbce4616c867ca62ba8d606",
+  "size": 526750,
+  "notes": "Future tab, fixed and clearer. Adding a what-if no longer freezes the app. The chart's line now sits inside its band and matches the dates below it, and Future, Pathfinder, Home and Ask all give the same 'now' dates. The home loan stays out of interest and net worth unless you include it. Cash shows each month's lowest balance. Chips fit on screen, range buttons sit under the chart, each chart is explained in a sentence, and the future cards read as plain label-and-answer rows. What if... gets the full keyboard, shows each move in words, keeps your own PF amount, and replaces a repeated what-if instead of adding a twin. Pathfinder says plainly when no plan under your rules stops money running short, and what would help.",
   "date": "2026-12-08"
 }
