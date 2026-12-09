@@ -1,9 +1,9 @@
 {
-  "versionCode": 41,
-  "versionName": "1.0.41",
-  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/unbroke/Unbroke-41.apk",
-  "sha256": "4d5ef778c7ca7384268f8f3bb350b7eabcbfc665edbce4616c867ca62ba8d606",
-  "size": 526750,
-  "notes": "Future tab, fixed and clearer. Adding a what-if no longer freezes the app. The chart's line now sits inside its band and matches the dates below it, and Future, Pathfinder, Home and Ask all give the same 'now' dates. The home loan stays out of interest and net worth unless you include it. Cash shows each month's lowest balance. Chips fit on screen, range buttons sit under the chart, each chart is explained in a sentence, and the future cards read as plain label-and-answer rows. What if... gets the full keyboard, shows each move in words, keeps your own PF amount, and replaces a repeated what-if instead of adding a twin. Pathfinder says plainly when no plan under your rules stops money running short, and what would help.",
-  "date": "2026-12-08"
+  "versionCode": 43,
+  "versionName": "1.0.43",
+  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/unbroke/Unbroke-43.apk",
+  "sha256": "50f5f1205a8d08bb3b5ac41024b51d30dbf5fe40cefe908a3a30e06a4bf24c89",
+  "size": 530930,
+  "notes": "Smoother and lighter everywhere. The app no longer redraws at full speed while you're just reading: the background glow, the Future tab's glow and the + ring share one gentle clock that slows when you're not touching the app and stops when it's off screen, which is easier on the battery. Switching tabs keeps your place and no longer rebuilds a tab whose data hasn't changed. Saving happens in the background, so taps stay instant. Futures are worked out in parallel, so the Future tab fills in several times faster. Cards no longer wobble when you start a scroll on them. Content scrolling under the status bar fades out instead of clashing with the clock. Future cards read better at large text sizes, and link arrows stay on the line with their words.",
+  "date": "2026-12-09"
 }
