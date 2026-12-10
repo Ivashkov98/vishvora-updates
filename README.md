@@ -16,3 +16,10 @@ The Unbroke app looks in `unbroke/` instead: it reads
 `https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/unbroke/latest.json` and installs the APK it
 names after checking its SHA-256. Only the newest Unbroke APK is kept in `unbroke/`; the Vishvora files above are
 separate and untouched by Unbroke updates.
+
+## Garden City
+
+The Garden City plant app looks in `gardencity/`: it reads
+`https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/gardencity/latest.json` and installs the APK it
+names after checking its SHA-256. Only the newest Garden City APK is kept in `gardencity/`; the Vishvora and Unbroke
+files are separate and untouched by Garden City updates.
