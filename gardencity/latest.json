@@ -1,9 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.5",
-  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/gardencity/GardenCity-5.apk",
-  "sha256": "b5b0109c7d657cbf28266d66d2ed3ef85577d53e2b5ca5dd46f83380cf30e9f5",
-  "size": 603504,
-  "notes": "First release of Garden City: your plants with Bangalore-season watering, reminders, a bloom calendar, living animated plants and a plant doctor.",
-  "date": "2026-12-10"
+  "versionCode": 6,
+  "versionName": "1.0.6",
+  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/gardencity/GardenCity-6.apk",
+  "sha256": "1a46ef45ac8aaaa379676a9693ba93cef169fe3c65c211dc01f2ddf563fb9a7b",
+  "size": 605284,
+  "notes": "Clear the sample garden: a banner on the garden screen and Settings → Your garden let you remove the sample plants (your own stay) or start over.",
+  "date": "2026-12-11"
 }
