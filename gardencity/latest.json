@@ -1,9 +1,9 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.6",
-  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/gardencity/GardenCity-6.apk",
-  "sha256": "1a46ef45ac8aaaa379676a9693ba93cef169fe3c65c211dc01f2ddf563fb9a7b",
-  "size": 605284,
-  "notes": "Clear the sample garden: a banner on the garden screen and Settings → Your garden let you remove the sample plants (your own stay) or start over.",
+  "versionCode": 8,
+  "versionName": "1.0.8",
+  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/gardencity/GardenCity-8.apk",
+  "sha256": "af66a12eb244b4b4bbf446cc0b4133b29074acca3124a7cae609b4bb8e6a0885",
+  "size": 618896,
+  "notes": "Your plants drawn properly (Egyptian starcluster, wandering dude, tiger kalanchoe, Victoria aralia). Swipe the balcony to see every plant. Set the light at each spot (Settings \u2192 Light in your spots). Neater care tiles and journal, a fixed watering strip, and a month chart instead of the bloom wheel.",
   "date": "2026-12-11"
 }
