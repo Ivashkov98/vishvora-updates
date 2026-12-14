@@ -1,9 +1,9 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.8",
-  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/gardencity/GardenCity-8.apk",
-  "sha256": "af66a12eb244b4b4bbf446cc0b4133b29074acca3124a7cae609b4bb8e6a0885",
-  "size": 618896,
-  "notes": "Your plants drawn properly (Egyptian starcluster, wandering dude, tiger kalanchoe, Victoria aralia). Swipe the balcony to see every plant. Set the light at each spot (Settings \u2192 Light in your spots). Neater care tiles and journal, a fixed watering strip, and a month chart instead of the bloom wheel.",
-  "date": "2026-12-11"
+  "versionCode": 12,
+  "versionName": "1.0.12",
+  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/gardencity/GardenCity-12.apk",
+  "sha256": "b134e4940609dd9c15afd6c261212b7d9f4313976388279caa4268c6835f6c4b",
+  "size": 627932,
+  "notes": "Watering now follows the real weather: Bangalore's daily evaporation from the forecast sets how fast pots dry, so cool winter weeks space waterings out and hot weeks bring them closer. Set each plant's pot size and material (Settings \u2192 Your pots). Light rain tops up pots in the open. See this week's drying on the Water tab.",
+  "date": "2026-12-14"
 }
