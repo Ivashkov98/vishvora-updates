@@ -1,9 +1,9 @@
 {
-  "versionCode": 43,
-  "versionName": "1.0.43",
-  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/unbroke/Unbroke-43.apk",
-  "sha256": "50f5f1205a8d08bb3b5ac41024b51d30dbf5fe40cefe908a3a30e06a4bf24c89",
-  "size": 530930,
-  "notes": "Smoother and lighter everywhere. The app no longer redraws at full speed while you're just reading: the background glow, the Future tab's glow and the + ring share one gentle clock that slows when you're not touching the app and stops when it's off screen, which is easier on the battery. Switching tabs keeps your place and no longer rebuilds a tab whose data hasn't changed. Saving happens in the background, so taps stay instant. Futures are worked out in parallel, so the Future tab fills in several times faster. Cards no longer wobble when you start a scroll on them. Content scrolling under the status bar fades out instead of clashing with the clock. Future cards read better at large text sizes, and link arrows stay on the line with their words.",
-  "date": "2026-12-09"
+  "versionCode": 44,
+  "versionName": "1.0.44",
+  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/unbroke/Unbroke-44.apk",
+  "sha256": "a95c1ea0086f9b2713078cc8c499f29c04d17a08c5dce575540d6a1b443b61ab",
+  "size": 536686,
+  "notes": "Gift and meal card balances now follow the spends you add: adding a spend takes it off the card's balance, editing it adjusts, deleting it puts the money back, and the add screen tells you the new balance before you save. Bank accounts still follow their SMS. Late money: rent, salary or other income that hasn't arrived by its date now stays in Coming up marked LATE, and closes by itself when the money comes in, even if the amount changed. You can also say it's not coming this month.",
+  "date": "2026-12-17"
 }
