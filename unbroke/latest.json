@@ -1,9 +1,9 @@
 {
-  "versionCode": 44,
-  "versionName": "1.0.44",
-  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/unbroke/Unbroke-44.apk",
-  "sha256": "a95c1ea0086f9b2713078cc8c499f29c04d17a08c5dce575540d6a1b443b61ab",
-  "size": 536686,
-  "notes": "Gift and meal card balances now follow the spends you add: adding a spend takes it off the card's balance, editing it adjusts, deleting it puts the money back, and the add screen tells you the new balance before you save. Bank accounts still follow their SMS. Late money: rent, salary or other income that hasn't arrived by its date now stays in Coming up marked LATE, and closes by itself when the money comes in, even if the amount changed. You can also say it's not coming this month.",
-  "date": "2026-12-17"
+  "versionCode": 45,
+  "versionName": "1.0.45",
+  "apk": "https://raw.githubusercontent.com/Ivashkov98/vishvora-updates/main/unbroke/Unbroke-45.apk",
+  "sha256": "21c26bcafa4b703b1c6225a861061029474347baf3b9111dc62bbc2d1592eeb1",
+  "size": 539758,
+  "notes": "Card minimum due fixed. Interest on a card you carry a balance on is now worked out on each day's balance, the way banks charge it, so a big payment just before the bill no longer makes the next minimum look tiny: the bill still carries the interest built up before the payment, plus its EMIs. The minimum is all of the interest and EMIs plus 5% of the rest, and it updates as you spend and pay. Tap the card payment to see how the bill is made up. The interest rate read from your statement is corrected too.",
+  "date": "2026-12-18"
 }
